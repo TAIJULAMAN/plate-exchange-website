@@ -1,27 +1,18 @@
 import { baseApi } from "../baseApi";
 
 
-const aboutUsApi = baseApi.injectEndpoints({
+const soldPlatesApi = baseApi.injectEndpoints({
           endpoints: (builder) => ({
-                    getAboutUs: builder.query({
-                              query: () => ({
-                                        url: 'setting/find_by_about_us',
+                    getSoldPlates: builder.query({
+                              query: ({params}) => ({
+                                        url: 'plates_sales/find_by_all_sold_plate_sales_list',
                                         method: 'GET',
                               }),
-                              providesTags: ['aboutUs'],
-                    }),
-                    updateAboutUs: builder.mutation({
-                              query: ({ requestData }) => ({
-                                        url: 'setting/about',
-                                        method: 'POST',
-                                        body: requestData,
-                              }),
-                              invalidatesTags: ['aboutUs'],
+                              providesTags: ['soldPlates'],
                     }),
           }),
 });
 
 export const {
-      useGetAboutUsQuery,
-      useUpdateAboutUsMutation
-} = aboutUsApi;
+      useGetSoldPlatesQuery,
+} = soldPlatesApi;
