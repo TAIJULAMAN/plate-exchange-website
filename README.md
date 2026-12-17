@@ -2,7 +2,7 @@
 
 A modern React-based web application for buying and selling UK number plates. This platform connects buyers and sellers in a secure marketplace environment with premium features and user dashboard functionality.
 
-## 🚀 Features
+## Features
 
 ### Core Functionality
 - **Buy & Sell Number Plates**: Browse and purchase UK number plates or list your own for sale
@@ -19,7 +19,7 @@ A modern React-based web application for buying and selling UK number plates. Th
 - **User Dashboard**: Profile management, listings, purchases, and communications
 - **Legal Pages**: Privacy policy, terms & conditions, and FAQ sections
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: React 19.1.0 with Vite
 - **Routing**: React Router DOM v7.8.0
@@ -31,7 +31,7 @@ A modern React-based web application for buying and selling UK number plates. Th
 - **Payment**: Stripe integration
 - **Real-time**: WebSocket support
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
@@ -51,7 +51,7 @@ src/
 └── layout/             # Layout components
 ```
 
-## 🔐 Authentication & Authorization
+## Authentication & Authorization
 
 The application includes:
 - **Private Routes**: Protected pages requiring authentication
@@ -59,7 +59,7 @@ The application includes:
 - **User Verification**: Email/phone verification system
 - **Password Reset**: Secure password recovery flow
 
-## 💳 Payment Integration
+## Payment Integration
 
 - Stripe Connect for secure transactions
 - Subscription management
@@ -68,7 +68,7 @@ The application includes:
 
 
 
-## 📄 License
+## License
 
 This project is private and proprietary.
 ---
